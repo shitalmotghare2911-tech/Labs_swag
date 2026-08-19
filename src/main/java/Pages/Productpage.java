@@ -27,10 +27,12 @@ public class Productpage {
 		return driver.findElement(firstProduct).isDisplayed();
 	}
 	
-	public void firstProductAddToCart()
+	public String firstProductAddToCart()
 	{
 		driver.findElement(addToCart).click();
+		return null;
 	}
+	
 	public void removeFirstProductFromCart()
 	{
 		driver.findElement(removeFirstProduct).click();
