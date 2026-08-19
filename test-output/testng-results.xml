@@ -1,61 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-08-19T15:11:41 IST" name="Default suite" finished-at="2026-08-19T15:12:21 IST" duration-ms="40308">
+  <suite started-at="2026-08-19T19:01:28 IST" name="Default suite" finished-at="2026-08-19T19:01:38 IST" duration-ms="9983">
     <groups>
     </groups>
-    <test started-at="2026-08-19T15:11:41 IST" name="Default test" finished-at="2026-08-19T15:12:21 IST" duration-ms="40308">
-      <class name="Testcases.ProductTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:Testcases.ProductTest@327514f]" started-at="2026-08-19T15:11:41 IST" name="setup" finished-at="2026-08-19T15:11:46 IST" duration-ms="4757" status="PASS">
+    <test started-at="2026-08-19T19:01:28 IST" name="Default test" finished-at="2026-08-19T19:01:38 IST" duration-ms="9983">
+      <class name="Testcases.cartTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Testcases.cartTest@22ff4249]" started-at="2026-08-19T19:01:28 IST" name="setup" finished-at="2026-08-19T19:01:32 IST" duration-ms="4412" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="addProductToCart()[pri:0, instance:Testcases.ProductTest@327514f]" started-at="2026-08-19T15:11:46 IST" name="addProductToCart" finished-at="2026-08-19T15:11:52 IST" duration-ms="5920" status="PASS">
+        <test-method signature="verifyCartPage()[pri:0, instance:Testcases.cartTest@22ff4249]" started-at="2026-08-19T19:01:32 IST" name="verifyCartPage" finished-at="2026-08-19T19:01:33 IST" duration-ms="1023" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- addProductToCart -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:Testcases.ProductTest@327514f]" started-at="2026-08-19T15:11:52 IST" name="teardown" finished-at="2026-08-19T15:11:52 IST" duration-ms="532" status="PASS">
+        </test-method> <!-- verifyCartPage -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Testcases.cartTest@22ff4249]" started-at="2026-08-19T19:01:33 IST" name="teardown" finished-at="2026-08-19T19:01:34 IST" duration-ms="488" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:Testcases.ProductTest@327514f]" started-at="2026-08-19T15:11:52 IST" name="setup" finished-at="2026-08-19T15:11:56 IST" duration-ms="3282" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Testcases.cartTest@22ff4249]" started-at="2026-08-19T19:01:34 IST" name="setup" finished-at="2026-08-19T19:01:36 IST" duration-ms="2635" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="removeProductFromCart()[pri:0, instance:Testcases.ProductTest@327514f]" started-at="2026-08-19T15:11:56 IST" name="removeProductFromCart" finished-at="2026-08-19T15:12:01 IST" duration-ms="5867" status="PASS">
+        <test-method signature="verifyProductInCart()[pri:0, instance:Testcases.cartTest@22ff4249]" started-at="2026-08-19T19:01:36 IST" name="verifyProductInCart" finished-at="2026-08-19T19:01:37 IST" duration-ms="948" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- removeProductFromCart -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:Testcases.ProductTest@327514f]" started-at="2026-08-19T15:12:01 IST" name="teardown" finished-at="2026-08-19T15:12:02 IST" duration-ms="404" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- teardown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:Testcases.ProductTest@327514f]" started-at="2026-08-19T15:12:02 IST" name="setup" finished-at="2026-08-19T15:12:05 IST" duration-ms="3578" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyFirstProductDisplyed()[pri:0, instance:Testcases.ProductTest@327514f]" started-at="2026-08-19T15:12:05 IST" name="verifyFirstProductDisplyed" finished-at="2026-08-19T15:12:11 IST" duration-ms="5918" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyFirstProductDisplyed -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:Testcases.ProductTest@327514f]" started-at="2026-08-19T15:12:11 IST" name="teardown" finished-at="2026-08-19T15:12:12 IST" duration-ms="371" status="PASS">
+        </test-method> <!-- verifyProductInCart -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Testcases.cartTest@22ff4249]" started-at="2026-08-19T19:01:37 IST" name="teardown" finished-at="2026-08-19T19:01:38 IST" duration-ms="397" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:Testcases.ProductTest@327514f]" started-at="2026-08-19T15:12:12 IST" name="setup" finished-at="2026-08-19T15:12:15 IST" duration-ms="3477" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyProductPage()[pri:0, instance:Testcases.ProductTest@327514f]" started-at="2026-08-19T15:12:15 IST" name="verifyProductPage" finished-at="2026-08-19T15:12:21 IST" duration-ms="5716" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyProductPage -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:Testcases.ProductTest@327514f]" started-at="2026-08-19T15:12:21 IST" name="teardown" finished-at="2026-08-19T15:12:21 IST" duration-ms="364" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- teardown -->
-      </class> <!-- Testcases.ProductTest -->
+      </class> <!-- Testcases.cartTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

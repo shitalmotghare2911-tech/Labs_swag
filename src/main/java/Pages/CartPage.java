@@ -9,7 +9,8 @@ public class CartPage extends BaseClass
 {
 	
 	WebDriver driver;
-	public void CartPage(WebDriver driver)
+	
+	public CartPage(WebDriver driver)
 	{
 		this.driver= driver;
 	}
@@ -48,7 +49,4 @@ public class CartPage extends BaseClass
 		driver.findElement(continueShopping).click();
 	}
 	
-	
-	
-
 }
